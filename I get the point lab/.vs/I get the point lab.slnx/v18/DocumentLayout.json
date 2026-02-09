@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Harper College\\CSC - 122\\Git Hub\\I get the point lab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F98D59C-3F9D-465A-AF5F-5217E22BAA36}|I get the point lab.vcxproj|D:\\Harper College\\CSC - 122\\Git Hub\\I get the point lab\\I get the point lab.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9F98D59C-3F9D-465A-AF5F-5217E22BAA36}|I get the point lab.vcxproj|solutionrelative:I get the point lab.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "I get the point lab.cpp",
+              "DocumentMoniker": "D:\\Harper College\\CSC - 122\\Git Hub\\I get the point lab\\I get the point lab.cpp",
+              "RelativeDocumentMoniker": "I get the point lab.cpp",
+              "ToolTip": "D:\\Harper College\\CSC - 122\\Git Hub\\I get the point lab\\I get the point lab.cpp",
+              "RelativeToolTip": "I get the point lab.cpp",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-09T04:20:21.897Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
